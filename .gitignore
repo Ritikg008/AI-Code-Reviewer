@@ -1,0 +1,10 @@
+# Environment variables — never commit secrets
+.env
+
+# Virtual environment
+venv/
+
+__pycache__/
+*.pyc
+
+.streamlit/secrets.toml
